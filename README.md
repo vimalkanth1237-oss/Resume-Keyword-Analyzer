@@ -2,6 +2,12 @@
 
 A beginner-friendly full-stack project built with React, Vite, Flask and Python. Upload a text-based PDF or DOCX resume, paste a job description, and compare detected skills.
 
+## 🚀 Live Demo
+
+Try the application here:
+
+https://resume-keyword-analyzer-w182.netlify.app/
+
 ## Project structure
 
 ```text
