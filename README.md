@@ -45,8 +45,8 @@ pip install -r requirements.txt
 python app.py
 ```
 
-Backend: http://127.0.0.1:5000
-
+Backend: [http://127.0.0.1:5000
+](https://resume-keyword-analyzer-fwv0.onrender.com/analyze)
 ## Run the frontend
 
 Open a second terminal in the project root:
