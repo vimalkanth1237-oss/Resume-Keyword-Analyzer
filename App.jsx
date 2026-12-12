@@ -19,7 +19,7 @@ function App() {
     formData.append("job_description", jobDescription);
 
     try {
-      const response = await fetch("http://127.0.0.1:5000/analyze", {
+      const response = await fetch("https://resume-keyword-analyzer-fwv0.onrender.com/analyze", {
         method: "POST",
         body: formData
       });
