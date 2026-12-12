@@ -1,0 +1,81 @@
+.app { min-height: 100vh; }
+.navbar {
+  height: 76px; padding: 0 max(6%, calc((100% - 1120px) / 2));
+  background: #fff; display: flex; justify-content: space-between;
+  align-items: center; border-bottom: 1px solid #ececf3;
+}
+.logo { display: flex; align-items: center; gap: 10px; font-size: 22px; font-weight: 800; color: #343a80; }
+.logo-icon { color: #7955e9; }
+.highlight { color: #7955e9; }
+.nav-label { color: #777b90; font-size: 13px; }
+.main-container { max-width: 900px; margin: auto; padding: 54px 20px 45px; }
+.hero { text-align: center; margin-bottom: 34px; }
+.hero-label {
+  display: inline-flex; align-items: center; gap: 7px; color: #7555df;
+  font-size: 11px; font-weight: 800; letter-spacing: 1.7px;
+  background: #eee9ff; padding: 8px 12px; border-radius: 30px;
+}
+.hero h1 { font-size: clamp(32px, 5vw, 46px); letter-spacing: -1.8px; margin: 17px 0 12px; }
+.hero h1 span { color: #7955e9; }
+.hero p { max-width: 590px; margin: auto; color: #777b90; line-height: 1.7; }
+.upload-section, .results-section {
+  background: white; padding: 30px; border: 1px solid #ececf3;
+  border-radius: 18px; box-shadow: 0 8px 30px rgba(34, 32, 75, .045);
+  margin-bottom: 25px;
+}
+.section-heading { margin-bottom: 23px; }
+.section-heading h2, .results-section > h2 { font-size: 21px; margin-bottom: 7px; }
+.section-heading p { color: #85889a; font-size: 14px; }
+.upload-box {
+  border: 2px dashed #b9a9ef; border-radius: 13px; padding: 34px 20px;
+  text-align: center; display: block; cursor: pointer; color: #7955e9; background: #faf9ff;
+  transition: background .2s, border-color .2s;
+}
+.upload-box:hover { background: #f4f0ff; border-color: #7955e9; }
+.upload-box h3 { margin: 12px 0 7px; color: #33364d; font-size: 16px; }
+.upload-box p { color: #888ba0; font-size: 13px; }
+.file-info {
+  display: flex; align-items: center; gap: 10px; background: #f3f0ff;
+  padding: 12px; margin-top: 14px; border-radius: 9px; color: #6042bc; font-size: 14px;
+}
+.file-info span { flex: 1; overflow-wrap: anywhere; }
+.file-info button { border: 0; background: transparent; color: #6042bc; display: grid; place-items: center; }
+.description-box { margin-top: 25px; }
+.description-box label { display: block; font-weight: 700; margin-bottom: 10px; font-size: 14px; }
+.description-box textarea {
+  width: 100%; padding: 14px; border: 1px solid #dedee8; border-radius: 10px;
+  outline: none; resize: vertical; min-height: 145px; color: #30334a; line-height: 1.6;
+}
+.description-box textarea:focus { border-color: #7955e9; box-shadow: 0 0 0 3px #7955e91a; }
+.analyze-button {
+  width: 100%; padding: 15px; margin-top: 19px; background: #7955e9;
+  color: white; border: 0; border-radius: 10px; font-weight: 700;
+  transition: background .2s, transform .2s;
+}
+.analyze-button:hover:not(:disabled) { background: #6240cb; transform: translateY(-1px); }
+.analyze-button:disabled { opacity: .65; cursor: not-allowed; }
+.error-message { padding: 14px 16px; background: #fff0f0; color: #bd3333; border: 1px solid #ffdada; border-radius: 10px; margin-bottom: 20px; }
+.results-section > h2 { margin-bottom: 20px; }
+.score-card { background: #f5f2ff; text-align: center; padding: 25px; border-radius: 13px; margin-bottom: 18px; }
+.score-card p { color: #686b80; font-weight: 600; font-size: 14px; }
+.score-card h2 { font-size: 48px; color: #7955e9; margin: 8px 0 15px; }
+.progress-bar { background: #ddd5f7; height: 10px; border-radius: 20px; overflow: hidden; }
+.progress-fill { height: 100%; background: #7955e9; border-radius: 20px; transition: width .5s; }
+.score-card small { display: block; margin-top: 11px; color: #777b90; }
+.result-card { padding: 20px 0; border-bottom: 1px solid #eeeef3; }
+.result-card:last-child { border-bottom: 0; padding-bottom: 0; }
+.result-card h3 { display: flex; align-items: center; gap: 9px; margin-bottom: 15px; font-size: 16px; }
+.skill-list { display: flex; flex-wrap: wrap; gap: 9px; }
+.skill-tag { padding: 7px 12px; border-radius: 20px; font-size: 13px; font-weight: 600; }
+.matched { color: #16834d; background: #e4f8ed; }
+.missing { color: #bd4141; background: #ffeded; }
+.empty-text { color: #888; font-size: 13px; }
+.result-card ul { padding-left: 21px; color: #666a7e; line-height: 1.9; font-size: 14px; }
+footer { display: flex; justify-content: center; align-items: center; gap: 8px; padding: 24px; color: #999bad; font-size: 12px; }
+@media (max-width: 600px) {
+  .navbar { padding: 0 5%; }
+  .nav-label { display: none; }
+  .main-container { padding-top: 38px; }
+  .upload-section, .results-section { padding: 20px; }
+  .hero h1 { letter-spacing: -1px; }
+}
