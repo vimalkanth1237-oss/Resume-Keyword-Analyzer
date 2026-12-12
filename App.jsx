@@ -1,8 +1,8 @@
 import React, { useState } from "react";
 import { FileSearch, Sparkles } from "lucide-react";
-import Navbar from "./components/Navbar";
-import UploadSection from "./components/UploadSection";
-import Results from "./components/Results";
+import Navbar from "./Navbar";
+import UploadSection from "./UploadSection";
+import Results from "./Results";
 import "./App.css";
 function App() {
   const [result, setResult] = useState(null);
